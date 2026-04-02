@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stolen Time</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mea+Culpa&family=Poppins:wght@300;400&family=Rubik+Glitch&display=swap" rel="stylesheet">
+</head>
+<body class="stolen-page">
+
+    <div class="navbar">
+        <img src="logo.png" class="logo">
+        <ul>
+            <li><a href="index.html"></a></li>
+            <li><a href="orbit.html">OUR ORBIT 🌙</a></li>
+            <li><a href="confession.html">MY CONFESSION 🌹</a></li>
+            <li><a href="stolen.html">STOLEN TIME ❤️</a></li>
+        </ul>
+    </div>
+
+    <div class="date-container">
+        <p class="valentine-text">If we are together, any day could be Valentine's Day 😉</p>
+        <h1>Tushar Sethi, would you like to go on a date with me? ♥️</h1>
+
+        <div class="button-group">
+            <button class="date-btn" onclick="showResponse('yes')">YES</button>
+            <button class="date-btn" onclick="showResponse('no')">NO</button>
+        </div>
+
+        <div id="response-message" class="response-style"></div>
+    </div>
+
+    <script>
+        function showResponse(answer) {
+            const display = document.getElementById('response-message');
+            if (answer === 'yes') {
+                display.innerHTML = "ab kon kiski choice ki movie ya series tolerate karega date p pata chalega, thank you baby 😘💀♥️";
+                display.style.color = "#ffb3b3"; 
+            } else {
+                display.innerHTML = "mera toh toy hi thik h 👍";
+                display.style.fontSize = "16px"; // Making the "No" reply smaller as you requested
+                display.style.color = "#ffffff";
+            }
+        }
+    </script>
+
+</body>
+</html>

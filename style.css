@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+.banner{
+    width: 100%;
+    height:100vh;
+    background-image:url(bg2.jfif);
+    background-size: auto;
+    background-position: center;
+}
+.logo{
+    width: 120px;
+    cursor: pointer;
+    margin-right: 20px;
+    margin-left: 60px;
+}
+.logo:hover{
+    filter: drop-shadow(0 0 10px #f800d3ea);
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.navbar{
+    width: 75%%;
+    margin: auto;
+    padding: 35px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.navbar ul li{
+    list-style: none;
+    display: inline-block;
+    margin: 0 20px;
+    position: relative;
+    bottom: -10px;
+}
+.navbar ul li a{
+    font-family:Rubik Glitch, system-ui;
+    font-size: 40px;
+    text-decoration: none;
+    color: #addcf5ea;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    padding: 10px 0;
+    display: inline-block;
+    transition: 0.3s;
+}
+.navbar ul li::after{
+    content: '';
+    height: 3px;
+    width: 0;
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    transition:width 0.5s;
+    background: #addcf5ea;
+}
+.navbar ul li:hover::after {
+    width: 100%;
+}
+.content{
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    text-align: center;
+    color: aliceblue;
+}
+.content h1{
+    font-family:Mea Culpa, cursive;
+    font-size: 80px;
+    margin-top: 80px;
+}
+.content p{
+    font-family:Montserrat, sans-serif;
+    font-size: 30px;
+    margin: 20px auto;
+    line-height: 25px; 
+    font-weight:300;
+    letter-spacing: 2px;
+}
+
+/* --- OUR ORBIT PAGE STYLES --- */
+
+.orbit-page {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('bg4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: block; 
+}
+
+
+.orbit-content-area {
+    padding-top: 140px; 
+    padding-bottom: 80px;
+    padding-left: 15%;
+    padding-right: 15%;
+    text-align: center;
+    color: white;
+}
+
+.orbit-content-area h1 {
+    font-family: 'Mea Culpa', cursive;
+    font-size: 75px;
+    margin-bottom: 30px;
+    text-shadow: 0px 0px 15px rgba(255, 255, 255, 0.2);
+}
+
+.orbit-content-area p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    line-height: 1.9; 
+    font-weight: 300;
+    margin-bottom: 30px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    letter-spacing: 0.5px;
+}
+
+.confession-page {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #lalala;
+    background-image: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),url('bg4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat:no-repeat;
+    display:block;
+}
+
+.confession-container {
+    padding-top: 140px; 
+    padding-bottom: 80px;
+    padding-left: 15%;
+    padding-right: 15%;
+    text-align: center;
+    color: white;
+}
+
+.confession-container h1 {
+    font-family: 'Mea Culpa', cursive;
+    font-size: 75px;
+    margin-bottom: 40px;
+    color: #ffb3b3; 
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.confession-container p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+    line-height: 1.9;
+    font-weight: 300;
+    font-style: italic; 
+    margin-bottom: 30px;
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.stolen-page {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('bg4.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.date-container {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 80px; 
+
+.valentine-text {
+    font-family: 'Poppins', sans-serif;
+    font-size: 22px;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.date-container h1 {
+    font-family: 'Mea Culpa', cursive;
+    font-size: 60px;
+    margin-bottom: 40px;
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+/* THE GLOWING PURPLE BUTTONS */
+.date-btn {
+    background: linear-gradient(45deg, #8a2be2, #4b0082);
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(138, 43, 226, 0.6);
+    transition: 0.3s;
+}
+
+.date-btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(138, 43, 226, 0.9);
+    background: linear-gradient(45deg, #9b4dff, #5d00a3);
+}
+
+.response-style {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    margin-top: 20px;
+    min-height: 40px; 
+    font-weight: 400;
+}s
